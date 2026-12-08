@@ -108,7 +108,7 @@ app.use(
 
         secret:
             process.env.SESSION_SECRET ||
-            "khasKU-rahasia",
+            "ganti-secret-ini-di-environment-vercel",
 
         resave: false,
 
@@ -213,6 +213,11 @@ app.use(
 app.use(
     "/api/iuran",
     require("./routers/iuran")
+);
+
+app.use(
+    "/api/kelas",
+    require("./routers/kelas")
 );
 
 // ===============================
